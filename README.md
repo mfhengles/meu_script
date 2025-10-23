@@ -8,4 +8,4 @@ linha de comando
 permissão
 chmod +x meu_primeiro_script.sh
 Execute o script com o comando:
-./meu_script.sh
+./meu_primeiro_script
