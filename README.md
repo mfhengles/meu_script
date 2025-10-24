@@ -1,11 +1,14 @@
-# meu_script
+# meu\_script
+
 ## Como executar o script Shell
-com o terminal aberto 
+
+com o terminal aberto
 editor de texto nano
-arquivo salvo 'meu_primeiro_script.sh'
+arquivo salvo 'meu\_primeiro\_script.sh'
 linha de comando
 #!/bin/bash
 permissão
-chmod +x meu_primeiro_script.sh
+chmod +x meu\_primeiro\_script.sh
 Execute o script com o comando:
-./meu_primeiro_script
+./meu\_primeiro\_script
+
